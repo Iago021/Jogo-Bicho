@@ -1,0 +1,10 @@
+C:\Users\Admin\Documents\Etec\Jogo do Bicho\Jogo do Bicho\bin\Debug\Jogo do Bicho.exe.config
+C:\Users\Admin\Documents\Etec\Jogo do Bicho\Jogo do Bicho\bin\Debug\Jogo do Bicho.exe
+C:\Users\Admin\Documents\Etec\Jogo do Bicho\Jogo do Bicho\bin\Debug\Jogo do Bicho.pdb
+C:\Users\Admin\Documents\Etec\Jogo do Bicho\Jogo do Bicho\obj\Debug\Jogo do Bicho.csproj.AssemblyReference.cache
+C:\Users\Admin\Documents\Etec\Jogo do Bicho\Jogo do Bicho\obj\Debug\Jogo_do_Bicho.Form1.resources
+C:\Users\Admin\Documents\Etec\Jogo do Bicho\Jogo do Bicho\obj\Debug\Jogo_do_Bicho.Properties.Resources.resources
+C:\Users\Admin\Documents\Etec\Jogo do Bicho\Jogo do Bicho\obj\Debug\Jogo do Bicho.csproj.GenerateResource.cache
+C:\Users\Admin\Documents\Etec\Jogo do Bicho\Jogo do Bicho\obj\Debug\Jogo do Bicho.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Documents\Etec\Jogo do Bicho\Jogo do Bicho\obj\Debug\Jogo do Bicho.exe
+C:\Users\Admin\Documents\Etec\Jogo do Bicho\Jogo do Bicho\obj\Debug\Jogo do Bicho.pdb
